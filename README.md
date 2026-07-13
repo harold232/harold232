@@ -61,9 +61,9 @@ Here are some ideas to get you started:
 
 
 [website]: https://www.linkedin.com/in/harold-aquino-03b17b165/
-<!--
+
 ---
 
 ### Spotify Playing 🎧 
-[<img src="[https://spotify-readme-one-bay.vercel.app/api/spotify-playing" alt="Spotify Now Playing" width="350" />](https://open.spotify.com/user/harold0248)
--->
+[<img src="[https://spotify-github-profile-sepia.vercel.app/api/spotify" alt="Spotify Now Playing" width="350" />](https://open.spotify.com/user/harold0248)
+
