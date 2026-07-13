@@ -64,6 +64,12 @@ Here are some ideas to get you started:
 
 ---
 
-### Spotify Playing 🎧 
-[<img src="[https://spotify-github-profile-sepia.vercel.app/api/spotify" alt="Spotify Now Playing" width="350" />](https://open.spotify.com/user/harold0248)
+### Spotify Playing 🎧
+
+<a href="https://open.spotify.com/user/harold0248">
+  <img
+    src="https://spotify-github-profile-sepia.vercel.app/api/spotify?v=1"
+    width="700"
+/>
+</a>
 
