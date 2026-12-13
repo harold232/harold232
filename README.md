@@ -1,5 +1,5 @@
 ### Hola 👋
-### Mi nombre es [Harold Aquino][website]. Estudiante de Ingeniería de Software.😄 :peru:
+### Mi nombre es [Harold Aquino][website]. Software Developer.😄 :peru:
 ###### Software Developer
 
 <!--
